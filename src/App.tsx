@@ -8,10 +8,7 @@ export default function App() {
   if (retirementValue === null) {
     return (
       <Phase1Accumulation
-        onUseForRetirement={(value) => {
-          alert("App received value: " + value);
-          setRetirementValue(value);
-        }}
+        onUseForRetirement={(value) =>setRetirementValue(value)}
       />
     );
   }

@@ -236,13 +236,8 @@ export default function Phase1Accumulation({
 
       <br />
 
-      <button
-        onClick={() => {
-        alert("Phase 1 button clicked");
-        onUseForRetirement(finalValue);
-      }}
-      >
-      Use this value in retirement income planner
+      <button onClick={() => onUseForRetirement(finalValue)}>
+        Use this value in retirement income planner
       </button>
     </div>
   );
